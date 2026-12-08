@@ -1,0 +1,6 @@
+Q1: Identify suspicious malware-related activity and the evidence supporting it.
+Q2: Investigate suspicious DNS requests, queried domains, and possible command-and-control communication.
+Q3: Identify HTTP requests, downloaded files, and possible malware delivery activity.
+Q4: Investigate suspicious network connections, including destination IPs, ports, and communication patterns.
+Q5: Investigate a suspicious host by retrieving evidence across DNS, HTTP, connection, SSL, and security alerts.
+Q6: Reconstruct the sequence of network activity using evidence from multiple log types.

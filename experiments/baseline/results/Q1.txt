@@ -1,0 +1,19 @@
+Baseline Query Q1
+Query: Identify suspicious malware-related activity and the evidence supporting it.
+
+Results:
+- Top-K: 7
+- Evidence types: 7 alerts (100%)
+- Unique datasets: 3
+- Lumma: 3
+- Fake Software Site: 3
+- Cold as Ice: 1
+- DNS/HTTP/Connection/SSL evidence: 0
+
+Observation:
+The baseline retrieved relevant malware alerts from three datasets, but all seven results were alerts. No DNS, HTTP, connection, or SSL evidence appeared in Top-7.
+
+Preliminary limitation:
+Similarity-based retrieval may prioritize similar alert records over diverse evidence sources needed for broader investigation.
+
+This is a preliminary Q1 observation, not a general conclusion.

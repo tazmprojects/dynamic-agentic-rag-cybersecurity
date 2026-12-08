@@ -1,0 +1,75 @@
+# Python environments
+rag_env/
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PCAP datasets
+*.pcap
+*.pcapng
+
+# Generated embeddings
+*.npy
+*.index
+
+# Large generated data
+embeddings/
+semantic_chunks/
+processed/
+evidence/
+zeek_logs/
+suricata_logs/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store# Python environments
+rag_env/
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PCAP datasets
+*.pcap
+*.pcapng
+
+# Generated embeddings
+*.npy
+*.index
+
+# Large generated data
+embeddings/
+semantic_chunks/
+processed/
+evidence/
+zeek_logs/
+suricata_logs/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
